@@ -1,0 +1,15 @@
+{
+  "name": "@landkhooneh/site-doctor-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit TTFB, HTTPS redirects, SSL expiry, security headers, robots.txt & sitemap.xml",
+  "type": "module",
+  "bin": {
+    "site-doctor": "./bin/site-doctor.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://landkhooneh.com/ai",
+  "repository": "https://github.com/LandKhooneh/site-doctor-cli",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
